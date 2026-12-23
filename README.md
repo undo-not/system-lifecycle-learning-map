@@ -2,7 +2,11 @@
 
 企画から開発、運用、保守、廃止までを扱う日本語のダッシュボードです。4分野・24テーマの **120項目** に、公開教材 **82件** と規格・指針 **18件** を紐付けています。
 
-## 開き方
+**[学習マップをブラウザで開く](https://undo-not.github.io/system-lifecycle-learning-map/)**
+
+GitHub Pages で公開しています。ダウンロードやログインは不要です。学習進捗は、開いたブラウザに保存されます。以前のサイトやローカル版の進捗は自動では引き継がれません。
+
+## オフラインで使う場合
 
 [index.html](https://github.com/undo-not/system-lifecycle-learning-map/raw/refs/heads/main/index.html) をダウンロードし、ブラウザで開きます。インストールやビルドは不要です。GitHubの「Code」から「Download ZIP」を選び、展開しても利用できます。
 
